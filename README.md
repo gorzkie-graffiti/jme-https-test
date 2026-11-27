@@ -1,5 +1,7 @@
 # J2ME HTTPS Connection Test
 
+(archived since its simple and needs no maintance)
+
 This project is a simple J2ME application (MIDlet) used to test if a legacy mobile device (like an old Sony Ericsson) can successfully establish a direct HTTPS connection to a modern web domain.
 
 Since modern APIs and websites enforce strict, updated SSL/TLS certificates that many legacy Java 2 Micro Edition (J2ME) devices do not support, this application helps diagnose whether your device can natively handle modern certificates or if it requires a proxy/bypass.
